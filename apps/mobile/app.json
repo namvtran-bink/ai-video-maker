@@ -8,11 +8,7 @@
     "userInterfaceStyle": "automatic",
     "platforms": ["ios", "android", "web"],
     "web": {
-      "bundler": "metro",
-      "output": "static"
-    },
-    "experiments": {
-      "typedRoutes": true
+      "bundler": "metro"
     }
   }
 }

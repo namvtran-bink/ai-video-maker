@@ -57,7 +57,7 @@ export default function StudioScreen() {
   const canRender = scenes.length > 0 && Boolean(projectId);
 
   useEffect(() => {
-    fetchJson("/capabilities").then(setCapabilities).catch(() => setCapabilities(null));
+    fetchJson<Record<string, unknown>>("/capabilities").then(setCapabilities).catch(() => setCapabilities(null));
   }, []);
 
   useEffect(() => {
