@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "AI Video Maker",
+  "version": "0.1.0",
+  "identifier": "local.ai-video-maker.app",
+  "build": {
+    "beforeDevCommand": "cd ../mobile && npm run web",
+    "devUrl": "http://localhost:8081",
+    "beforeBuildCommand": "cd ../mobile && npx expo export -p web",
+    "frontendDist": "../../mobile/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "AI Video Maker",
+        "width": 1180,
+        "height": 820,
+        "minWidth": 900,
+        "minHeight": 680
+      }
+    ]
+  }
+}

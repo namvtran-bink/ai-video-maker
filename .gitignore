@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+build/
+target/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+local_data/
+*.db
+*.sqlite
+*.mp4
+*.mov

@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "AI Video Maker",
+    "slug": "ai-video-maker",
+    "scheme": "aivideomaker",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

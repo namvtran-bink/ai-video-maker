@@ -1,0 +1,16 @@
+{
+  "name": "ai-video-maker",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "api": "cd services/local-api && ../../.venv/bin/python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8787",
+    "mobile": "cd apps/mobile && npm run start",
+    "web": "cd apps/mobile && npm run web",
+    "desktop": "cd apps/desktop && npm run tauri:dev",
+    "test:api": ".venv/bin/python -m unittest discover -s services/local-api/tests"
+  },
+  "workspaces": [
+    "apps/mobile",
+    "apps/desktop"
+  ]
+}
